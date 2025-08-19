@@ -1,0 +1,28 @@
+{
+   "browsers": [
+      {
+         "browser": "Chrome",
+         "platform": "Windows 10",
+         "versions": [
+            "latest-1"
+         ]
+      }
+   ],
+   "run_settings": {
+      "reporter_config_file": "base_reporter_config.json",
+      "build_name": "Amazon-Cypress-Assignment",
+      "parallels": 2,
+      "specs": "cypress/e2e/amazon/*.cy.js",
+      "ignore_files": "",
+      "network": false,
+      "headless": false,
+      "npm_dependencies": {
+        "cypress":"14.0.0"
+      },
+      "cypress_version": "14.0.0"
+   },
+   "tunnel_settings": {
+      "tunnel": false,
+      "tunnel_name": null
+   }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "lambdatest-amazon-cypress-assignment",
+  "version": "1.0.0",
+  "description": "Cypress tests: Amazon iPhone & Galaxy add-to-cart with price; parallel & LambdaTest",
+  "scripts": {
+    "test": "cypress run",
+    "open": "cypress open",
+    "test:iphone": "cypress run --spec cypress/e2e/amazon/iphone.cy.js",
+    "test:galaxy": "cypress run --spec cypress/e2e/amazon/galaxy.cy.js",
+    "test:parallel-local": "concurrently -n IPHONE,GALAXY -c auto \"npm:test:iphone\" \"npm:test:galaxy\"",
+    "lt:run": "npx lambdatest-cypress run --config-file lambdatest-config.json --cy=\"--config-file cypress.config.js\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0",
+    "cypress": "^14.5.4",
+    "lambdatest-cypress-cli": "^3.0.41"
+  }
+}

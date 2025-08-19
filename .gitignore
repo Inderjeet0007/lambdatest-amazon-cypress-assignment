@@ -1,0 +1,9 @@
+node_modules
+cypress/videos
+cypress/screenshots
+.DS_Store
+.hyperexecuteignore
+base_reporter_config.json
+he_conv.yaml
+package-lock.json
+lambdatest_run.json
